@@ -1,0 +1,8 @@
+draw_set_valign(1)
+draw_set_halign(1)
+draw_set_font(Font1)
+draw_set_colour(c_white)
+draw_text(455,720,"W para atirar, S para escudo")
+draw_set_valign(-1)
+draw_set_halign(-1)
+draw_set_font(-1)

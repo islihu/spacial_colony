@@ -1,0 +1,2 @@
+retorno=false;
+tocou=false;

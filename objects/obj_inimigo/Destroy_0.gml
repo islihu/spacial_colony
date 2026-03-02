@@ -1,0 +1,1 @@
+audio_play_sound(sfx_alien_morre,4,0)

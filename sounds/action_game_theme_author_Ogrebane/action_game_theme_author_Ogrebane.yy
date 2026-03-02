@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"action_game_theme_author_Ogrebane",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":48.937485,
+  "exportDir":"",
+  "name":"action_game_theme_author_Ogrebane",
+  "parent":{
+    "name":"AUDIO",
+    "path":"folders/AUDIO.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"action_game_theme_author_Ogrebane.wav",
+  "volume":1.0,
+}
